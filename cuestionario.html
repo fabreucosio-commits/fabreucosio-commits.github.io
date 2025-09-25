@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuestionario de Salud | CuidaTechLab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="gobiernomx.png" alt="Gobierno de México" class="logo-gobierno" />
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="formulario">
+      <h2>Cuestionario de Salud</h2>
+      <form>
+        <label for="curp">CURP:</label>
+        <input type="text" id="curp" required />
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" required />
+
+        <label for="peso">Peso (kg):</label>
+        <input type="number" id="peso" required />
+
+        <label for="talla">Talla (cm):</label>
+        <input type="number" id="talla" required />
+
+        <label for="enfermedades">Enfermedades crónico-degenerativas:</label>
+        <textarea id="enfermedades"></textarea>
+
+        <label for="acciones">Acciones para mantener su estado de salud:</label>
+        <textarea id="acciones"></textarea>
+
+        <label for="deporte">Hábitos deportivos:</label>
+        <textarea id="deporte"></textarea>
+
+        <label for="alimentacion">Hábitos alimenticios:</label>
+        <textarea id="alimentacion"></textarea>
+
+        <button type="submit">Enviar</button>
+        <a href="index.html"><button type="button">Regresar</button></a>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 CuidaTechLab · Gobierno de México</p>
+  </footer>
+</body>
+</html>

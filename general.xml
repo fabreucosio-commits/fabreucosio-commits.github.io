@@ -1,0 +1,21 @@
+<body>
+  <header>
+    <!-- Logotipo y menú -->
+  </header>
+
+  <section class="hero">
+    <!-- Banner institucional -->
+  </section>
+
+  <section class="stats">
+    <!-- Estadísticas nacionales -->
+  </section>
+
+  <section class="intro">
+    <!-- Presentación del proyecto -->
+  </section>
+
+  <footer>
+    <!-- Créditos institucionales -->
+  </footer>
+</body>

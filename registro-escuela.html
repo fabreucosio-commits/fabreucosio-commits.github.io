@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro de Escuela | CuidaTechLab México</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="gobiernomx.png" alt="Gobierno de México" class="logo-gobierno" />
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="analisis-escuela.html">Ver Análisis</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Formulario de Registro de Escuela</h2>
+    <form action="guardar-escuela.php" method="POST">
+      <label for="nombre">Nombre de la escuela:</label>
+      <input type="text" name="nombre" required />
+
+      <label for="cct">Clave CCT:</label>
+      <input type="text" name="cct" required />
+
+      <label for="nivel">Nivel educativo:</label>
+      <select name="nivel" required>
+        <option value="">Seleccionar</option>
+        <option value="Preescolar">Preescolar</option>
+        <option value="Primaria">Primaria</option>
+        <option value="Secundaria">Secundaria</option>
+        <option value="Media Superior">Media Superior</option>
+        <option value="Superior">Superior</option>
+      </select>
+
+      <label for="estado">Estado:</label>
+      <input type="text" name="estado" required />
+
+      <label for="municipio">Municipio:</label>
+      <input type="text" name="municipio" required />
+
+      <label for="director">Nombre del director:</label>
+      <input type="text" name="director" required />
+
+      <label for="correo">Correo institucional:</label>
+      <input type="email" name="correo" required />
+
+      <div class="botones-formulario">
+        <button type="submit">Registrar Escuela</button>
+        <a href="index.html"><button type="button">Regresar</button></a>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 CuidaTechLab · Gobierno de México</p>
+  </footer>
+</body>
+</html>
